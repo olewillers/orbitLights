@@ -10,7 +10,7 @@ that cycles through every possible light state. And a Program that generates a r
 state that is shown for a random time. Please add you own programs!
 
 ## Demo
-[Watch orbitLights.mp4](orbitLights.mp4)
+[](https://github.com/olewillers/orbitLights/orbitLights.mp4)
 
 ## Hardware
 - An old Traffic light with classic Light Bulbs
