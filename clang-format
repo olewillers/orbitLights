@@ -1,0 +1,8 @@
+CompileFlags:
+  Add: [
+    "-I/usr/avr/include",
+    "-D__AVR_ATmega2560__", 
+    "-fshort-enums"
+  ]
+Diagnostics:
+  Suppress: ["drv_unable_to_find_directory_expect_file"]
